@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://erimworks.com/qualityos/yokak-kidr/">
+<link rel="alternate" hreflang="tr" href="https://erimworks.com/qualityos/yokak-kidr/">
+<link rel="alternate" hreflang="en" href="https://erimworks.com/en/qualityos/yokak-self-assessment/">
+<link rel="alternate" hreflang="x-default" href="https://erimworks.com/qualityos/yokak-kidr/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>YÖKAK KİDR ve BİDR Hazırlama Yazılımı — QualityOS</title>
+<meta name="description" content="Kurum iç değerlendirme raporunu (KİDR) ve birim raporlarını (BİDR) kanıta bağlı hazırlayın: YÖKAK Kurumsal Akreditasyon Programı ölçütleri, PUKÖ ve dış değerlendirme veri odası tek sistemde.">
+<meta name="keywords" content="KİDR hazırlama, BİDR, kurum iç değerlendirme raporu, birim iç değerlendirme raporu, YÖKAK, Kurumsal Akreditasyon Programı, KAP, ara değerlendirme, yükseköğretim kalite güvencesi, akreditasyon yazılımı">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Erimworks">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://erimworks.com/qualityos/yokak-kidr/">
+<meta property="og:title" content="YÖKAK KİDR ve BİDR Hazırlama Yazılımı — QualityOS">
+<meta property="og:description" content="Kurum iç değerlendirme raporunu (KİDR) ve birim raporlarını (BİDR) kanıta bağlı hazırlayın: YÖKAK Kurumsal Akreditasyon Programı ölçütleri, PUKÖ ve dış değerlendirme veri odası tek sistemde.">
+<meta property="og:image" content="https://erimworks.com/assets/og-qualityos.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erimworks.com/assets/og-qualityos.png">
+<meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/site.css?v=dcda303776">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://erimworks.com/qualityos/#app",
+      "name": "QualityOS",
+      "url": "https://erimworks.com/qualityos/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "YÖKAK ölçütleri sistemde hazır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ölçüt setleri kurulumda tanımlanır. QualityOS hazır bir sete sabitlenmiş değildir: kurum, Kurumsal Akreditasyon Programı'nın güncel ölçütlerini standart kütüphanesine tanımlar ve rapor şablonu bu başlıklarla kurulur. Ölçütler değiştiğinde iki sürüm karşılaştırılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "BİDR ile KİDR arasındaki bağ nasıl kurulur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Birim raporları ve kurum raporu aynı ölçüt başlıklarını kullanır. Birim raporları kurum raporunda toplanır ve hangi birimin hangi başlığı boş bıraktığı listelenir; kurum raporu yeniden yazılmaz, birim kayıtlarından derlenir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rapor Word ya da PDF olarak alınabiliyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İç değerlendirme raporu sistemde derlenir ve dışa aktarılır. Kurumun istediği başlık düzeni şablonda tanımlanır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ara değerlendirme ve izleme için ayrı bir kurulum gerekir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gerekmez. Ara değerlendirme ve izleme süreçleri aynı ölçüt seti ve kanıt kayıtları üzerinden yürür; ziyaret için dış değerlendirme ekibine veri odası açılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rapor metnini yapay zekâ mı yazıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Raporun gerçekleri yapay zekâdan gelmez. Rapor kanıt kayıtlarından deterministik olarak üretilir; yapay zekâ yalnız bulguları cümleye çevirip taslak ekler ve insan onayı olmadan hiçbir metin yayımlanmaz."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Erimworks",
+          "item": "https://erimworks.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "QualityOS",
+          "item": "https://erimworks.com/qualityos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "YÖKAK KİDR ve BİDR",
+          "item": "https://erimworks.com/qualityos/yokak-kidr/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erimworks.com/qualityos/yokak-kidr/#webpage",
+      "url": "https://erimworks.com/qualityos/yokak-kidr/",
+      "name": "YÖKAK KİDR ve BİDR Hazırlama Yazılımı — QualityOS",
+      "description": "Kurum iç değerlendirme raporunu (KİDR) ve birim raporlarını (BİDR) kanıta bağlı hazırlayın: YÖKAK Kurumsal Akreditasyon Programı ölçütleri, PUKÖ ve dış değerlendirme veri odası tek sistemde.",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://erimworks.com/#site"
+      },
+      "about": {
+        "@id": "https://erimworks.com/qualityos/#app"
+      },
+      "publisher": {
+        "@id": "https://erimworks.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://erimworks.com/assets/og-qualityos.png",
+        "width": 1200,
+        "height": 630
+      },
+      "workTranslation": {
+        "@id": "https://erimworks.com/en/qualityos/yokak-self-assessment/#webpage"
+      },
+      "dateModified": "2026-11-30",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lede"
+        ]
+      }
+    }
+  ]
+}
+</script>
+<script src="/assets/cerez.js?v=5e4ee30156" defer></script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe atla</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="/">Erimworks</a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <a href="/unvportal/">Yazılım</a>
+      <a href="/#uygulamalar">Uygulamalar</a>
+      <a href="/iletisim/">İletişim</a>
+    </nav>
+    <nav class="lang" aria-label="Dil / Language">
+      <a href="/qualityos/yokak-kidr/" hreflang="tr" aria-current="page">TR</a>
+      <a href="/en/qualityos/yokak-self-assessment/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="icerik" class="wrap">
+  <p class="crumbs"><a href="/">Erimworks</a><span>/</span><a href="/qualityos/">QualityOS</a><span>/</span>YÖKAK KİDR ve BİDR<span class="crumbs-date">Son güncelleme: <time datetime="2026-11-30">30 Kasım 2026</time></span></p>
+
+  <div class="read">
+    <h1>YÖKAK KİDR ve BİDR hazırlığı: rapor kanıttan üretilir</h1>
+    <p class="lede">Üniversitelerin her yıl YÖKAK'a sunduğu kurum iç değerlendirme raporu (KİDR) çoğu kurumda birim raporlarından elle derlenir. QualityOS'ta ölçüt başlıkları kurulumda tanımlanır, her başlığın kanıtı yıl boyunca işin içinden gelir ve kurum raporu bu kayıtlardan üretilir.</p>
+    <div class="actions">
+      <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Sunum talep edin</a><!--/email_off-->
+      <!--email_off--><a class="btn btn-quiet" href="mailto:contact@erimworks.com?subject=QualityOS%20%C3%B6rnek%20verili%20deneme%20kurulumu&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0ADenemede%20g%C3%B6rmek%20istedi%C4%9Finiz%20ak%C4%B1%C5%9F%20%28%C3%B6r.%20komisyon%20toplant%C4%B1s%C4%B1%2C%20kan%C4%B1t%2C%20D%C3%96F%2C%20rapor%29%3A%0A">Örnek verili deneme kurulumu isteyin</a><!--/email_off-->
+    </div>
+  </div>
+  <section aria-labelledby="h-nasil" class="read">
+    <div class="section-head"><h2 id="h-nasil">Nasıl işler</h2></div>
+    <ol>
+      <li><strong>Ölçüt setini tanımlayın.</strong> Kurumsal Akreditasyon Programı'nın güncel ölçüt ve alt ölçütleri standart kütüphanesine girilir; rapor şablonu bu başlıklarla kurulur.</li>
+      <li><strong>Sorumluları bağlayın.</strong> Her alt ölçüt sorumlu birime, birimde görev olarak kişiye düşer. Kişi kendi ekranında hangi kanıtın, ne zamana kadar beklendiğini görür.</li>
+      <li><strong>Kanıtı yıl boyunca biriktirin.</strong> Komisyon kararları, toplantı tutanakları, PUKÖ ölçümleri ve göstergeler ölçüte bağlanır. Kanıt yüklenmemiş görev kapanmaz.</li>
+      <li><strong>Birim raporunu (BİDR) toplayın.</strong> Birim kalite temsilcisi metin alanlarını doldurur; başlığa bağlı kanıt ve göstergeler sistemden gelir. Boş kalan başlıklar listelenir.</li>
+      <li><strong>Kurum raporunu (KİDR) üretin.</strong> Birim raporları kurum raporunda toplanır. Kanıtı olmayan iddia desteksiz işaretlenir ve rapor doğrulamadan geçmez. Rapor dışa aktarılır.</li>
+      <li><strong>Dış değerlendirmeye açın.</strong> Kurumsal akreditasyon ya da ara değerlendirme sürecinde dış değerlendirme ekibi (DİZE) belgeleri veri odasından, süreli ve kayıtlı erişimle görür.</li>
+    </ol>
+    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Rapor takviminizi yazın, sunumda bir KİDR döngüsünü kendi ölçüt başlıklarınızla gösterelim.</a><!--/email_off--></p>
+  </section>
+  <section aria-labelledby="h-deterministik" class="read">
+    <div class="section-head"><h2 id="h-deterministik">Rapor neden kanıt kayıtlarından üretilmeli</h2></div>
+    <p>Elle derlenen raporda bir iddianın hangi belgeye dayandığı çoğu zaman yalnız yazanın hafızasındadır. QualityOS'ta her iddia bir ölçüt maddesine ve en az bir kanıta bağlanır; rapor bu bağlardan deterministik olarak üretilir, yani aynı veriden her seferinde aynı çıktı çıkar.</p>
+    <p>"Henüz ölçülmedi" ile "ölçüldü, karşılanmadı" ayrı durumlardır ve ikincisi gizlenmez. Yapay zekâ yalnız motorun çıkardığı bulguları cümleye çevirip taslak ekler; metnin kökeni görüntülenebilir ve insan onayı olmadan hiçbir cümle yayımlanmaz.</p>
+  </section>
+  <section aria-labelledby="h-puko" class="read">
+    <div class="section-head"><h2 id="h-puko">PUKÖ döngüsünün kapandığını göstermek</h2></div>
+    <p>Kurumsal değerlendirmede bir uygulamanın planlandığını görmek yetmez; izlendiğini ve sonucuna göre iyileştirildiğini gösteren kanıt beklenir. QualityOS'ta her eylem planla, uygula, kontrol et ve önlem al aşamalarından geçer. Kontrol aşamasında ölçüm sonucu girilmemiş eylem kapanmaz; dönem raporunda açık görünür.</p>
+    <p>Göstergeler hedefi, birimi ve dönemiyle tanımlanır. PUKÖ kapanışı, iyileştirmenin ardından göstergenin gerçekten değişip değişmediğine bakar. Böylece raporun izleme ve iyileştirme bölümleri yıl sonunda yazılan bir anlatı değil, yıl boyunca biriken kayıt olur.</p>
+  </section>
+  <section aria-labelledby="h-degisim" class="read">
+    <div class="section-head"><h2 id="h-degisim">Ölçütler değiştiğinde</h2></div>
+    <p>YÖKAK ölçütleri ve kılavuzları zaman içinde güncellenir. QualityOS'ta bir ölçüt setinin iki sürümü karşılaştırılır ve değişen maddeler çıkarılır; madde soy ağacı, bir maddenin önceki sürümdeki karşılığını zincirle gösterir. Eşleme kurulduğunda eski sürüme bağlı kanıtın hangisinin yeni maddede de geçerli olduğu görülür.</p>
+    <p class="small muted">Karşılaştırma çıktısı hiçbir kaydı kendiliğinden değiştirmez: sistem önerir, yetkili kişi yayımlar.</p>
+  </section>
+  <section aria-labelledby="h-birlikte" class="read">
+    <div class="section-head"><h2 id="h-birlikte">Program akreditasyonu ve ISO ile birlikte</h2></div>
+    <p>Kurum düzeyindeki hazırlık, program akreditasyonlarıyla aynı kanıt havuzunu kullanır. Bir komisyon kararı hem KİDR'deki bir alt ölçüte hem bir programın akreditasyon ölçütüne bağlanabilir; belge bir kez yüklenir. Ayrıntılar için <a href="/qualityos/program-akreditasyonu/">program akreditasyonu</a> ve <a href="/qualityos/iso-21001-iso-9001/">ISO 21001, ISO 9001 ve EFQM</a> sayfalarına bakın.</p>
+    <p class="small">QualityOS bir kalite yönetimi yazılımıdır; akreditasyon, denetim ya da belgelendirme yetkisi taşımaz ve <a href="https://www.yokak.gov.tr/">Yükseköğretim Kalite Kurulu</a> ile bir ortaklık ya da onay iddia etmez. Akreditasyon kararını YÖKAK verir.</p>
+  </section>
+  <section aria-labelledby="h-sss" class="read">
+    <div class="section-head"><h2 id="h-sss">Sık sorulanlar</h2></div>
+    <div class="faq">
+      <details>
+        <summary>YÖKAK ölçütleri sistemde hazır mı?</summary>
+        <p>Ölçüt setleri kurulumda tanımlanır. QualityOS hazır bir sete sabitlenmiş değildir: kurum, Kurumsal Akreditasyon Programı'nın güncel ölçütlerini standart kütüphanesine tanımlar ve rapor şablonu bu başlıklarla kurulur. Ölçütler değiştiğinde iki sürüm karşılaştırılır.</p>
+      </details>
+      <details>
+        <summary>BİDR ile KİDR arasındaki bağ nasıl kurulur?</summary>
+        <p>Birim raporları ve kurum raporu aynı ölçüt başlıklarını kullanır. Birim raporları kurum raporunda toplanır ve hangi birimin hangi başlığı boş bıraktığı listelenir; kurum raporu yeniden yazılmaz, birim kayıtlarından derlenir.</p>
+      </details>
+      <details>
+        <summary>Rapor Word ya da PDF olarak alınabiliyor mu?</summary>
+        <p>İç değerlendirme raporu sistemde derlenir ve dışa aktarılır. Kurumun istediği başlık düzeni şablonda tanımlanır.</p>
+      </details>
+      <details>
+        <summary>Ara değerlendirme ve izleme için ayrı bir kurulum gerekir mi?</summary>
+        <p>Gerekmez. Ara değerlendirme ve izleme süreçleri aynı ölçüt seti ve kanıt kayıtları üzerinden yürür; ziyaret için dış değerlendirme ekibine veri odası açılır.</p>
+      </details>
+      <details>
+        <summary>Rapor metnini yapay zekâ mı yazıyor?</summary>
+        <p>Raporun gerçekleri yapay zekâdan gelmez. Rapor kanıt kayıtlarından deterministik olarak üretilir; yapay zekâ yalnız bulguları cümleye çevirip taslak ekler ve insan onayı olmadan hiçbir metin yayımlanmaz.</p>
+      </details>
+    </div>
+  </section>
+  <section aria-labelledby="h-diger" class="read">
+    <div class="section-head"><h2 id="h-diger">QualityOS'ta diğer konular</h2></div>
+    <ul>
+      <li><a href="/qualityos/">QualityOS ana sayfası: bir dönem nasıl geçer, güvenlik, kurulum</a></li>
+      <li><a href="/qualityos/program-akreditasyonu/">Program akreditasyonu (MÜDEK, TEPDAD, ABET ve diğerleri)</a></li>
+      <li><a href="/qualityos/iso-21001-iso-9001/">ISO 21001, ISO 9001 ve EFQM</a></li>
+      <li><a href="/qualityos/dof-ic-denetim/">DÖF, iç denetim ve risk</a></li>
+      <li><a href="/qualityos/komisyon-toplanti-karar/">Komisyon, toplantı ve karar takibi</a></li>
+      <li><a href="/qualityos/kanit-yonetimi/">Kanıt yönetimi</a></li>
+      <li><a href="/qualityos/dis-degerlendirme-veri-odasi/">Dış değerlendirme ve veri odası</a></li>
+    </ul>
+  </section>
+  <hr class="rule">
+
+  <section class="read" aria-labelledby="h-talep">
+    <h2 id="h-talep" style="margin-top:0">Kendi kurumunuzla görün</h2>
+    <p>Sunumda kendi ölçüt başlıklarınız ve birim yapınızla bir rapor dönemini baştan sona gösteririz.</p>
+    <div class="actions">
+      <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Sunum talep edin</a><!--/email_off-->
+      <!--email_off--><a class="btn btn-quiet" href="mailto:contact@erimworks.com?subject=QualityOS%20%C3%B6rnek%20verili%20deneme%20kurulumu&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0ADenemede%20g%C3%B6rmek%20istedi%C4%9Finiz%20ak%C4%B1%C5%9F%20%28%C3%B6r.%20komisyon%20toplant%C4%B1s%C4%B1%2C%20kan%C4%B1t%2C%20D%C3%96F%2C%20rapor%29%3A%0A">Örnek verili deneme kurulumu isteyin</a><!--/email_off-->
+    </div>
+  </section>
+
+  <section class="read">
+    <h2 lang="en">In English</h2>
+    <p class="en" lang="en"><a href="/en/qualityos/yokak-self-assessment/" hreflang="en">Read this page in English</a> · QualityOS helps universities prepare the institutional self-assessment report (KİDR) that is submitted to YÖKAK every year, and the unit reports (BİDR) behind it. The criteria are defined at deployment, evidence is linked to them throughout the year, and the report is produced deterministically from those records; a claim without evidence is marked unsupported. QualityOS holds no accreditation authority.</p>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p style="margin:0">© <span class="yr">2026</span> Erimworks ·
+      <!--email_off--><a href="mailto:contact@erimworks.com">contact@erimworks.com</a><!--/email_off--> ·
+      <a href="/">Ana sayfa</a> ·
+      <a href="/qualityos/">QualityOS</a> ·
+      <a href="/iletisim/">İletişim</a> ·
+      <a href="/hakkimizda/">Hakkımızda</a> ·
+      <a href="/gizlilik/">Gizlilik</a> ·
+      <a href="/en/qualityos/yokak-self-assessment/" hreflang="en" lang="en">English</a>
+    </p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.yr').forEach(function(n){n.textContent=new Date().getFullYear();});</script>
+</body>
+</html>
