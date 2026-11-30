@@ -114,7 +114,7 @@
       <tbody>
         <tr><td><a href="/en/unvportal/labs/">UNVPortal Labs</a></td><td>University and research laboratories</td><td>Laboratory management system (LIMS): samples, instrument booking, consumable stock, attendance</td></tr>
         <tr><td><a href="/en/unvportal/exams/">UNVPortal Exams</a></td><td>Faculties and colleges</td><td>Question bank, booklet generation, optical marking, learning and programme outcome analysis</td></tr>
-        <tr><td><a href="/en/unvportal/quality/">UNVPortal Quality</a></td><td>Quality coordination offices</td><td>Tasks and evidence, corrective action and risk, regulatory impact analysis, internal audit, self-assessment reports</td></tr>
+        <tr><td><a href="/en/qualityos/">QualityOS</a></td><td>Quality coordination offices</td><td>Tasks and evidence, corrective action and risk, regulatory impact analysis, internal audit, self-assessment reports</td></tr>
         <tr><td><a href="/en/medical-tourism/">International Patient OS</a></td><td>Clinics treating patients from abroad</td><td>One inbox, case record, surgery and travel planning, per-case finance, incentive files</td></tr>
         <tr><td><a href="/en/school-management/">KursOS</a></td><td>Art, music and language schools</td><td>Lesson schedule, packages and waitlists, parent portal, collections and teacher earnings; white-label</td></tr>
         <tr><td><a href="/testroster/" hreflang="tr">TestRoster</a></td><td>Android developers</td><td>Finds testers for Google Play 14-day closed tests and produces a measurable test file</td></tr>
@@ -126,7 +126,7 @@
     <ul>
       <li><strong>One deployment per institution.</strong> Every B2B deployment is configured around the institution's unit structure, business rules and permission scheme. The licence is quoted based on user count and selected modules, and runs in the cloud or on the institution's own server.</li>
       <li><strong>Tenant isolation at database level.</strong> Each institution's data is held in its own tenant record; the separation is enforced not in application code but in the database's row-level security (RLS) rules.</li>
-      <li><strong>Define once, every module reads it.</strong> UNVPortal's Labs and Exams modules read unit, staff and course definitions from the same database; Quality runs on its own database and only reads those records. The same data is not entered twice, and modules can be licensed separately.</li>
+      <li><strong>Define once, every module reads it.</strong> UNVPortal's Labs and Exams modules read unit, staff and course definitions from the same database; QualityOS, a separate product, takes evidence from those records by reading them only. The same data is not entered twice, and modules and products can be licensed separately.</li>
       <li><strong>Two interface languages.</strong> The platforms ship with Turkish and English interfaces; the legal texts of the mobile apps are published in up to 18 languages.</li>
       <li><strong>Response time.</strong> Institutional enquiries are answered within a business day, app support requests within two, through <!--email_off--><a href="mailto:contact@erimworks.com">contact@erimworks.com</a><!--/email_off-->.</li>
     </ul>
