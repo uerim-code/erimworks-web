@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://erimworks.com/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/astrorota/</loc>
@@ -14,19 +14,51 @@
   </url>
   <url>
     <loc>https://erimworks.com/en/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/en/about/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/en/contact/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/en/medical-tourism/</loc>
     <lastmod>2026-11-13</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/committee-meetings-decisions/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/corrective-action-internal-audit/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/evidence-management/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/external-review-data-room/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/iso-21001-iso-9001/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/programme-accreditation/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/en/qualityos/yokak-self-assessment/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/en/restla/</loc>
@@ -46,19 +78,15 @@
   </url>
   <url>
     <loc>https://erimworks.com/en/unvportal/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/en/unvportal/exams/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/en/unvportal/labs/</loc>
-    <lastmod>2026-11-13</lastmod>
-  </url>
-  <url>
-    <loc>https://erimworks.com/en/unvportal/quality/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/gizlilik/</loc>
@@ -66,11 +94,11 @@
   </url>
   <url>
     <loc>https://erimworks.com/hakkimizda/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/iletisim/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/iskele/</loc>
@@ -169,6 +197,38 @@
     <lastmod>2026-11-13</lastmod>
   </url>
   <url>
+    <loc>https://erimworks.com/qualityos/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/dis-degerlendirme-veri-odasi/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/dof-ic-denetim/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/iso-21001-iso-9001/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/kanit-yonetimi/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/komisyon-toplanti-karar/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/program-akreditasyonu/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://erimworks.com/qualityos/yokak-kidr/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://erimworks.com/restla/</loc>
     <lastmod>2026-11-13</lastmod>
   </url>
@@ -250,18 +310,14 @@
   </url>
   <url>
     <loc>https://erimworks.com/unvportal/</loc>
-    <lastmod>2026-11-13</lastmod>
-  </url>
-  <url>
-    <loc>https://erimworks.com/unvportal/kalite/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/unvportal/labs/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://erimworks.com/unvportal/sinav/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>
