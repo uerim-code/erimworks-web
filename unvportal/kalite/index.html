@@ -230,7 +230,7 @@
       "workTranslation": {
         "@id": "https://erimworks.com/en/unvportal/quality/#webpage"
       },
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-11-30",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -263,11 +263,12 @@
 </header>
 
 <main id="icerik" class="wrap">
-  <p class="crumbs"><a href="/">Erimworks</a><span>/</span><a href="/unvportal/">UNVPortal</a><span>/</span>Quality<span class="crumbs-date">Son güncelleme: <time datetime="2026-11-08">8 Kasım 2026</time></span></p>
+  <p class="crumbs"><a href="/">Erimworks</a><span>/</span><a href="/unvportal/">UNVPortal</a><span>/</span>Quality<span class="crumbs-date">Son güncelleme: <time datetime="2026-11-30">30 Kasım 2026</time></span></p>
 
   <div class="read">
     <h1>UNVPortal Quality: kanıtı oluştuğu anda toplar</h1>
     <p class="lede">UNVPortal Quality, üniversiteler ve yükseköğretim kurumları için geliştirilmiş web tabanlı bir kalite yönetim ve akreditasyon sistemidir. Süreç ve komisyon tanımları, toplantı, karar ve eylem takibi, ölçüte bağlı kanıt yönetimi, PUKÖ döngüsü ve iç değerlendirme raporları aynı kayıttan yürür. Uygunsuzluk ve düzeltici faaliyet, risk, mevzuat yükümlülükleri, iç denetim, yönetimin gözden geçirmesi ve gösterge izleme de aynı sistemin parçasıdır. Sistemi kurumun tamamı kullanır: akademik ve idari ayrımı olmadan her personel kendisine tanımlı görevi yapar ve kanıtını yükler. Rapor dönemi geldiğinde toplanacak yeni bir şey kalmaz.</p>
+    <p>Sistem işin takibini de üstlenir: toplantı takvimi, hatırlatmalar, süresi geçen eylemlerin üst kademeye bildirilmesi ve dönem raporunun kanıt toplama yükü kendiliğinden yürür. Kalite birimi belge peşinde koşmak yerine eksik kalanı görür.</p>
     <div class="actions">
       <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=UNVPortal%20Quality%20sunum%20talebi">Sunum talep edin</a><!--/email_off-->
       <a class="btn btn-quiet" href="https://unvportal.com/giris/quality" rel="noopener">Kullanıcı girişi</a>
@@ -318,6 +319,15 @@
 
     <h3>Komisyon yönetimi</h3>
     <p>Komisyonlar üyeleri, görev tanımı ve toplantı takvimiyle kurulur; bir kişinin hangi komisyonlarda yer aldığı tek ekranda görünür.</p>
+
+    <h3>Toplantı planlama ve hatırlatma</h3>
+    <p>Her komisyon için toplantı yükümlülüğü tanımlanır (ör. yılda dört toplantı) ve yıllık takvim buna göre kurulur. Planlanması gereken toplantı planlanmadıysa ya da yapılmadıysa komisyon üyeleri uyarılır. Davetler sistemden gider. Katılımcılar toplantıdan önce hatırlatma alır, gündemin ve tutanağın kesinleşmesi için ayrıca hatırlatma gider. Toplantıya katılmayacağını bildiren kişiye hatırlatma gitmez. Kesinleşen tutanak kilitlenir; sonradan gereken düzeltme ek tutanak olarak eklenir, asıl metin değişmez.</p>
+
+    <h3>Kanıt işin kendisinden doğar</h3>
+    <p>Toplantı yapıldığında tutanak, kararlar ve karardan doğan eylemler kanıt olarak kaydedilir; ayrıca toplanmaları gerekmez. Taranmış bir tutanak yüklendiğinde metin okunur, kararlar, katılımcılar ve eylemler ayrıştırılır ve her alan için güven düzeyi gösterilir. Düşük güvenli alanlar onaya düşer. Kanıt yüklenmeden görev kapanmaz. Kanıtlar varsayılan olarak süresiz saklanır; kurum isterse saklama süresi koyar. Süresi dolmadan önce sorumlulara bildirim gider, bildirim gitmeden hiçbir kanıt silinmez.</p>
+
+    <h3>Kurul hiyerarşisi ve takip zinciri</h3>
+    <p>Birim komisyonları üst komisyonlara bağlanır (ör. bölüm → fakülte → üniversite kalite komisyonu); bir komisyonun ekranında üst komisyonu ve alt komisyonları görünür. Süresi geçen eylem kademeli olarak yükselir: önce sorumluya, sonra hesap verene, uzun gecikmede komisyon başkanına bildirilir. Aynı kademe için bildirim her gün tekrarlanmaz.</p>
 
     <h3>Toplantı, karar ve eylem</h3>
     <p>Toplantı gündemi hazırlanır, karar tutanağa yazılır ve karardan doğan eylem sorumlusuyla, hedef tarihiyle birlikte açılır. Süresi geçen eylemler ayrı listede toplanır. Bir sonraki toplantının gündemi önceki toplantının açık eylemleriyle başlar.</p>
@@ -387,7 +397,7 @@
     <p>Yapay zeka rapor metni yazabilir, ama raporun gerçeklerini o üretmez: deterministik motorun çıkardığı bulguları cümleye çevirir ve taslak iddia olarak ekler. Metnin kökeni görüntülenebilir, insan onayı olmadan yayımlanamaz, kanıtsız iddia zaten onaydan geçmez.</p>
 
     <h3>Veri odası</h3>
-    <p>Dış değerlendiriciye kurumun sisteminde hesap açılmaz. Davet bağlantısı, e-postasına gönderilen tek kullanımlık kod ve süreli bir oturumla yalnız kendisine açılan bölüm ve belgeleri görür; her görüntüleme ve her indirme kayda geçer. Soru sorar — kurum cevabı onayladığında yayımlanır; ek kanıt talep eder; ziyaret takvimini görür. Süre dolduğunda ya da erişim iptal edildiğinde oturum anında kapanır.</p>
+    <p>Dış değerlendiriciye kurumun sisteminde hesap açılmaz. Davet bağlantısı, e-postasına gönderilen tek kullanımlık kod ve süreli bir oturumla yalnız kendisine açılan bölüm ve belgeleri görür; her görüntüleme ve her indirme kayda geçer. Soru sorar — kurum cevabı onayladığında yayımlanır; ek kanıt talep eder; ziyaret takvimini görür. Süre dolduğunda ya da erişim iptal edildiğinde oturum anında kapanır. Dış değerlendirme ekibine (DİZE) iki rol tanımlanır: değerlendirici belgeleri görür, soru sorar ve ek kanıt ister; izleyici yalnız görüntüler, yazışma yapamaz.</p>
   </section>
 
   <section aria-labelledby="h-mobil" class="read">
