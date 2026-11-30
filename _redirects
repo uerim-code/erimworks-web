@@ -4,3 +4,9 @@
 # aramada kendi kendiyle yarışırdı, o yüzden kalıcı yönlendirme.
 /scanyra/lens-alternative/  /en/scanyra/microsoft-lens-alternative/  301
 /scanyra/lens-alternative   /en/scanyra/microsoft-lens-alternative/  301
+# QualityOS 2026-11-30'da UNVPortal'dan ayrı ürün oldu (Ümit kararı). Eski modül sayfaları yeni
+# kalıcı adreslere taşındı; dış bağlantılar ve indeks kaybolmasın diye kalıcı yönlendirme.
+/unvportal/kalite/          /qualityos/      301
+/unvportal/kalite           /qualityos/      301
+/en/unvportal/quality/      /en/qualityos/   301
+/en/unvportal/quality       /en/qualityos/   301

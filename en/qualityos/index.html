@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://erimworks.com/en/qualityos/">
+<link rel="alternate" hreflang="tr" href="https://erimworks.com/qualityos/">
+<link rel="alternate" hreflang="en" href="https://erimworks.com/en/qualityos/">
+<link rel="alternate" hreflang="x-default" href="https://erimworks.com/qualityos/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>QualityOS — Quality and Accreditation Management for Universities</title>
+<meta name="description" content="QualityOS, quality and accreditation management for universities: YÖKAK self-assessment reports, committee and meeting tracking, evidence management, corrective action, internal audit and an assessor data room.">
+<meta name="keywords" content="quality management system, accreditation software, higher education quality assurance, self-assessment report software, PDCA, corrective action software, internal audit software, committee management, evidence management, data room, QualityOS">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Erimworks">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:url" content="https://erimworks.com/en/qualityos/">
+<meta property="og:title" content="QualityOS — quality and accreditation management">
+<meta property="og:description" content="QualityOS, quality and accreditation management for universities: YÖKAK self-assessment reports, committee and meeting tracking, evidence management, corrective action, internal audit and an assessor data room.">
+<meta property="og:image" content="https://erimworks.com/assets/og-qualityos-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erimworks.com/assets/og-qualityos-en.png">
+<meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/site.css?v=dcda303776">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "@id": "https://erimworks.com/qualityos/#app",
+      "name": "QualityOS",
+      "alternateName": [
+        "UNVPortal Quality"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Quality and accreditation management system",
+      "operatingSystem": "Web browser; iOS and Android",
+      "url": "https://erimworks.com/qualityos/",
+      "installUrl": "https://quality.unvportal.com/login",
+      "description": "Quality and accreditation management system for universities and higher education institutions. Evidence is linked to criteria as the work is done; committees, meetings, decisions and actions, PDCA, corrective action, internal audit, risk, regulatory tracking, unit and institutional self-assessment reports and an assessor data room run on the same record. Holds no accreditation authority.",
+      "inLanguage": [
+        "tr",
+        "en"
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Universities and higher education institutions"
+      },
+      "featureList": [
+        "YÖKAK self-assessment reports (KİDR and BİDR)",
+        "Programme accreditation (MÜDEK, TEPDAD, ABET and others)",
+        "ISO 21001, ISO 9001 and EFQM",
+        "Corrective action, internal audit and risk",
+        "Committees, meetings and decision tracking",
+        "Evidence management",
+        "External review and the data room",
+        "Three-step escalation of overdue actions",
+        "Locked minutes and addenda",
+        "OCR with confidence levels",
+        "Deterministic, evidence-linked report generation",
+        "SAML 2.0, OIDC, Microsoft Entra ID, Keycloak, LDAP/Active Directory, SCIM",
+        "iOS and Android app"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "description": "Enterprise licence; priced by quote.",
+        "availability": "https://schema.org/InStock",
+        "url": "https://erimworks.com/en/contact/",
+        "eligibleCustomerType": "http://purl.org/goodrelations/v1#Business",
+        "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://erimworks.com/#founder",
+        "name": "Ümit Can Erim"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://erimworks.com/#org",
+        "name": "Erimworks",
+        "url": "https://erimworks.com/"
+      },
+      "provider": {
+        "@id": "https://erimworks.com/#org"
+      },
+      "image": "https://erimworks.com/assets/og-qualityos-en.png",
+      "screenshot": "https://erimworks.com/assets/qualityos/pano-en.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are the YÖKAK criteria ready in the system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Criteria sets are defined during deployment. QualityOS is not tied to a fixed set: the institution defines the current criteria of the YÖKAK Institutional Accreditation Programme, or any other framework it works with, in the standards library, and the report template is built from those headings. When the criteria change, the two versions are compared."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is our data kept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data is hosted in Germany (EU), in Hetzner's Nuremberg data centre. Each institution's data is separated at the database level with row-level security. The institution can also have the system installed on its own servers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with our single sign-on (SSO)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SAML 2.0, OIDC, Microsoft Entra ID, Keycloak and LDAP/Active Directory are supported; SCIM provisions and deprovisions accounts automatically. User mapping and role rules are set up during deployment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does deployment take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of units, the size of the evidence archive to migrate and the identity provider connection. A schedule for your institution is drawn up in the discovery meeting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we migrate our existing evidence archive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The existing evidence archive is uploaded to QualityOS in bulk. Which folder goes to which criterion is mapped together during deployment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many units can be defined?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no limit on the unit tree. Faculties, departments, institutes, centres and administrative units sit in the same tree."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AI write the report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The facts in the report do not come from AI. The report is produced deterministically from evidence records, and a claim without evidence is marked unsupported, so the report cannot be approved. AI only turns those findings into sentences as a draft; the origin of the text can be viewed and nothing is published without human approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a mobile app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is an iOS and Android app, distributed to the institution's team as part of the deployment. Field notes, findings, evidence attachments and document scanning are done from the phone; without a connection, records queue on the device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does QualityOS grant accreditation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. QualityOS is quality management software; it holds no authority to accredit, audit or certify. The decision is made by YÖKAK or the relevant accreditation or certification body."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is licensed per institution; the price is quoted based on user count and scope. For a quote and a live demo, write to contact@erimworks.com."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Erimworks",
+          "item": "https://erimworks.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "QualityOS",
+          "item": "https://erimworks.com/en/qualityos/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erimworks.com/en/qualityos/#webpage",
+      "url": "https://erimworks.com/en/qualityos/",
+      "name": "QualityOS — Quality and Accreditation Management for Universities",
+      "description": "QualityOS, quality and accreditation management for universities: YÖKAK self-assessment reports, committee and meeting tracking, evidence management, corrective action, internal audit and an assessor data room.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://erimworks.com/#site"
+      },
+      "about": {
+        "@id": "https://erimworks.com/qualityos/#app"
+      },
+      "publisher": {
+        "@id": "https://erimworks.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://erimworks.com/assets/og-qualityos-en.png",
+        "width": 1200,
+        "height": 630
+      },
+      "translationOfWork": {
+        "@id": "https://erimworks.com/qualityos/#webpage"
+      },
+      "dateModified": "2026-11-30",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".lede"
+        ]
+      }
+    }
+  ]
+}
+</script>
+<script src="/assets/cerez.js?v=5e4ee30156" defer></script>
+</head>
+<body>
+<a class="skip" href="#icerik">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="/en/">Erimworks</a>
+    <nav class="site-nav" aria-label="Main menu">
+      <a href="/en/unvportal/">Software</a>
+      <a href="/en/#apps">Apps</a>
+      <a href="/en/contact/">Contact</a>
+    </nav>
+    <nav class="lang" aria-label="Dil / Language">
+      <a href="/qualityos/" hreflang="tr" lang="tr">TR</a>
+      <a href="/en/qualityos/" hreflang="en" aria-current="page">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="icerik" class="wrap">
+  <p class="crumbs"><a href="/en/">Erimworks</a><span>/</span>QualityOS<span class="crumbs-date">Last updated: <time datetime="2026-11-30">30 November 2026</time></span></p>
+
+  <div class="read">
+    <h1>QualityOS: quality and accreditation management for universities</h1>
+    <p class="lede">QualityOS links evidence to a criterion at the moment the work is done, so there is nothing left to collect when reporting time comes. From committee meetings to corrective action, from unit reports to the external assessor's data room, all quality work runs on the same record.</p>
+    <ul>
+      <li>An overdue action escalates on its own: the owner, the accountable person, the committee chair.</li>
+      <li>The institutional self-assessment report is produced from evidence records; a claim without evidence is marked unsupported.</li>
+      <li>The external review team sees documents in a time-limited, logged data room, not in email attachments.</li>
+    </ul>
+    <div class="actions">
+      <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%20%28number%20of%20units%2C%20reporting%20calendar%2C%20frameworks%20you%20work%20with%29%3A%0A">Request a demo</a><!--/email_off-->
+      <!--email_off--><a class="btn btn-quiet" href="mailto:contact@erimworks.com?subject=QualityOS%20trial%20deployment%20with%20sample%20data&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AWhat%20you%20want%20to%20see%20in%20the%20trial%20%28e.g.%20committee%20meeting%2C%20evidence%2C%20corrective%20action%2C%20report%29%3A%0A">Ask for a trial with sample data</a><!--/email_off-->
+    </div>
+    <p class="small muted" style="margin-top:14px">If your institution already uses QualityOS: <a href="https://quality.unvportal.com/login" rel="noopener">sign in</a> (quality.unvportal.com).</p>
+    <figure style="margin:26px 0 8px">
+      <img src="/assets/qualityos/pano-en.webp" width="1136" height="850" alt="QualityOS admin dashboard: today&#x27;s summary (open actions, unread notifications, decisions awaiting finalisation, overdue decisions, evidence awaiting verification) and quality health indicators, each with its own source." loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-3);background:#fff">
+      <figcaption class="small muted" style="margin-top:10px">Admin dashboard, quality coordinator view. Screenshot taken with demo institution data.</figcaption>
+    </figure>
+    <nav class="small muted" aria-label="On this page" style="margin-top:22px">On this page:
+      <a href="#h-farkli">What is different</a> ·
+      <a href="#h-donem">A period, step by step</a> ·
+      <a href="#h-konular">Topics</a> ·
+      <a href="#h-cerceve">YÖKAK and other frameworks</a> ·
+      <a href="#h-karar">For decision makers</a> ·
+      <a href="#h-guvenlik">Security and data protection</a> ·
+      <a href="#h-kurulum">Deployment</a> ·
+      <a href="#h-sss">FAQ</a>
+    </nav>
+  </div>
+  <section aria-labelledby="h-farkli" class="read">
+    <div class="section-head"><h2 id="h-farkli">What is different</h2></div>
+    <ul>
+      <li><strong>Delays do not stay quiet.</strong> An overdue action escalates in three steps: first to the owner, then to the accountable person, and after a long delay to the committee chair. The same step is not repeated every day.</li>
+      <li><strong>Final minutes do not change.</strong> Minutes are locked once final; a later correction is added as an addendum and the original text stays as it was. A locked agenda changes only through an amendment.</li>
+      <li><strong>Extracted text says how sure it is.</strong> Every decision, participant and action extracted from scanned minutes shows a confidence level and its position on the page; a person confirms low-confidence fields.</li>
+      <li><strong>Report facts are computed, not written.</strong> The report is produced deterministically from evidence records: the same data gives the same output. AI only turns findings into sentences as a draft; no text is published without human approval.</li>
+    </ul>
+  </section>
+  <section aria-labelledby="h-donem" class="read">
+    <div class="section-head"><h2 id="h-donem">A quality period with QualityOS, step by step</h2>
+      <p>A year in the quality coordinator's office runs in this order. Each step feeds on the record of the previous one.</p>
+    </div>
+    <ol>
+      <li><strong>Annual plan.</strong> Each committee gets a meeting obligation (for example four meetings a year) and the annual calendar is built from it. Work that arises from a criterion lands on the responsible person as a task. <a href="/en/qualityos/committee-meetings-decisions/">Details: Committees, meetings and decision tracking</a></li>
+      <li><strong>Meetings and reminders.</strong> Invitations go out from the system; participants are reminded before the meeting and before the agenda and minutes are finalised. If a meeting that should be planned has not been, committee members are warned. Nobody who has said they will not attend is reminded. <a href="/en/qualityos/committee-meetings-decisions/">Details: Committees, meetings and decision tracking</a></li>
+      <li><strong>From minutes to decisions, actions and evidence.</strong> When a meeting takes place, the minutes, the decisions and the actions arising from them are recorded and become evidence; nobody has to collect them later. If scanned minutes are uploaded, the text is read and the fields are extracted. <a href="/en/qualityos/evidence-management/">Details: Evidence management</a></li>
+      <li><strong>Escalation of delays.</strong> An action past its due date is reported in turn to the owner, the accountable person and the committee chair. The next meeting's agenda starts with the previous meeting's open actions. <a href="/en/qualityos/committee-meetings-decisions/">Details: Committees, meetings and decision tracking</a></li>
+      <li><strong>PDCA measurement.</strong> Every action passes through plan, do, check and act. An action cannot close until a measurement is entered at the check stage, so whether an improvement worked stays on record. <a href="/en/qualityos/iso-21001-iso-9001/">Details: ISO 21001, ISO 9001 and EFQM</a></li>
+      <li><strong>Unit reports.</strong> The unit quality representative follows the unit's tasks and evidence; the evidence and indicators for each criterion heading of the unit self-assessment report (BİDR) come from the system. <a href="/en/qualityos/yokak-self-assessment/">Details: YÖKAK self-assessment reports (KİDR and BİDR)</a></li>
+      <li><strong>Institutional report.</strong> Unit reports are assembled into the institutional self-assessment report (KİDR). Which unit left which heading empty is listed; a claim without evidence does not pass report validation. <a href="/en/qualityos/yokak-self-assessment/">Details: YÖKAK self-assessment reports (KİDR and BİDR)</a></li>
+      <li><strong>External review and the data room.</strong> The external review team (DİZE in Turkish) gets time-limited access by one-time code, without an account on the institution's system; they see only the documents opened to them, and every view and download is logged. <a href="/en/qualityos/external-review-data-room/">Details: External review and the data room</a></li>
+    </ol>
+    <figure style="margin:26px 0 8px">
+      <img src="/assets/qualityos/toplanti-en.webp" width="836" height="426" alt="Meeting record with agenda items, the minutes text field and the notice &#x27;The agenda is locked: it can be changed only through an amendment&#x27;." loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-3);background:#fff">
+      <figcaption class="small muted" style="margin-top:10px">Meeting record: locked agenda and versioned minutes. Demo institution data.</figcaption>
+    </figure>
+    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%20%28number%20of%20units%2C%20reporting%20calendar%2C%20frameworks%20you%20work%20with%29%3A%0A">Ask for a demo to see this flow with your own committee structure and reporting calendar.</a><!--/email_off--></p>
+  </section>
+  <section aria-labelledby="h-konular">
+    <div class="section-head">
+      <h2 id="h-konular">QualityOS by topic</h2>
+      <p>Each topic has its own page explaining how it works, step by step, with its common questions.</p>
+    </div>
+    <div class="rows">
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/yokak-self-assessment/">YÖKAK self-assessment reports (KİDR and BİDR)</a></h3>
+          <p>Defining the Institutional Accreditation Programme criteria, collecting unit reports and producing the institutional self-assessment report from linked evidence.</p>
+        </div>
+      </article>
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/programme-accreditation/">Programme accreditation (MÜDEK, TEPDAD, ABET and others)</a></h3>
+          <p>Setting up each programme accreditor's criteria as its own set, linking one piece of evidence to several criteria and finding gaps.</p>
+        </div>
+      </article>
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/iso-21001-iso-9001/">ISO 21001, ISO 9001 and EFQM</a></h3>
+          <p>Running the shared management-system topics (internal audit, management review, corrective action, risk, documented information) on the same records as accreditation.</p>
+        </div>
+      </article>
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/corrective-action-internal-audit/">Corrective action, internal audit and risk</a></h3>
+          <p>From nonconformity to root cause, corrective action and effectiveness check; corrective actions raised from audit findings, and a risk heat map.</p>
+        </div>
+      </article>
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/committee-meetings-decisions/">Committees, meetings and decision tracking</a></h3>
+          <p>Committee terms and membership history, meeting obligations, reminders, locked minutes, actions arising from decisions and three-step escalation.</p>
+        </div>
+      </article>
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/evidence-management/">Evidence management</a></h3>
+          <p>Evidence that comes out of the work itself, records linked to criteria, upload and verification as separate permissions, OCR from minutes and retention rules.</p>
+        </div>
+      </article>
+      <article class="row no-ic">
+        <div>
+          <h3><a href="/en/qualityos/external-review-data-room/">External review and the data room</a></h3>
+          <p>Time-limited, watermarked access for the external review team without an account, by one-time code; questions, extra evidence requests and the visit schedule.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="h-cerceve" class="read">
+    <div class="section-head"><h2 id="h-cerceve">YÖKAK, programme accreditation and quality standards</h2></div>
+    <p>Criteria sets in QualityOS are not fixed: the institution defines the criteria of the frameworks it works with in the standards library. Tasks, evidence, PDCA and the self-assessment report are linked to those criteria. An institution can prepare for the <a href="https://www.yokak.gov.tr/">YÖKAK</a> Institutional Accreditation Programme, several programme accreditations and an ISO management system at the same time; one piece of evidence is linked to several criteria and uploaded once.</p>
+    <table>
+      <tr><th>Framework</th><th>Who awards it, at what level</th><th>How it runs in QualityOS</th></tr>
+      <tr><td><a href="/en/qualityos/yokak-self-assessment/">YÖKAK Institutional Accreditation Programme, interim review</a></td><td>Turkish Higher Education Quality Council; institution level</td><td>Criteria set defined at deployment → unit tasks → evidence → BİDR and KİDR</td></tr>
+      <tr><td><a href="/en/qualityos/programme-accreditation/">MÜDEK, TEPDAD, HEPDAK, EPDAD, FEDEK, STAR and the other agencies YÖKAK authorises</a></td><td>Programme level, by discipline</td><td>Each agency's criteria as a set → programme tasks → evidence → self-study report</td></tr>
+      <tr><td><a href="/en/qualityos/programme-accreditation/">ABET, AACSB, ASIIN, FIBAA and the other international agencies YÖKAK recognises; EQUIS, AMBA</a></td><td>Programme or school level</td><td>Criteria set → reuse of shared evidence through mapping → report</td></tr>
+      <tr><td><a href="/en/qualityos/yokak-self-assessment/">ENQA's European Standards and Guidelines (ESG)</a></td><td>Quality assurance in the European Higher Education Area</td><td>ESG headings as a criteria set → mapping to institutional criteria → gap analysis</td></tr>
+      <tr><td><a href="/en/qualityos/iso-21001-iso-9001/">ISO 21001, ISO 9001, the EFQM Model</a></td><td>Management system; certified or assessed by a third party</td><td>Internal audit, management review, corrective action and risk on one record → audit pack</td></tr>
+    </table>
+    <p class="small">QualityOS is quality management software. It holds no authority to accredit, audit or certify on behalf of any body, and it claims no endorsement from or partnership with any of the organisations above; the accreditation decision belongs to the relevant body.</p>
+    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%20%28number%20of%20units%2C%20reporting%20calendar%2C%20frameworks%20you%20work%20with%29%3A%0A">Tell us which frameworks you work with, and the demo will show how your criteria sets would be set up.</a><!--/email_off--></p>
+  </section>
+  <section aria-labelledby="h-karar" class="read">
+    <div class="section-head"><h2 id="h-karar">For decision makers</h2></div>
+    <h3>Vice-rector and senior management</h3>
+    <p>The dashboard shows open actions, overdue decisions and evidence awaiting verification, each with its source; quality is not reduced to a single score. The inputs of management review (indicators, open corrective actions, audit findings, risks) come from the system, and the decisions it takes are tracked as actions.</p>
+    <h3>Quality coordinator's office</h3>
+    <p>Instead of chasing documents, you see what is missing: which unit has no evidence for which criterion, which meeting did not happen, which action is late. Unit reports are assembled into the institutional report, so the reporting period no longer turns into an evidence-collection week.</p>
+    <h3>IT department</h3>
+    <p>Identity comes from the institution's own provider (SAML 2.0, OIDC, Microsoft Entra ID, Keycloak, LDAP and Active Directory); SCIM provisions and deprovisions accounts automatically. Institutional data is separated at the database level with row-level security. Data from other systems arrives through SFTP and read-only database connectors, without writing code. The institution can also have the system installed on its own servers.</p>
+    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%20%28number%20of%20units%2C%20reporting%20calendar%2C%20frameworks%20you%20work%20with%29%3A%0A">Let us plan a demo around your team's roles.</a><!--/email_off--></p>
+  </section>
+  <section aria-labelledby="h-neyapar" class="read">
+    <div class="section-head"><h2 id="h-neyapar">What it does</h2></div>
+    <h3>Tasks and evidence</h3>
+    <p>Work that arises from a criterion lands on the responsible person as a task. They see on their own screen what to do, by when and which evidence is expected. A task without evidence does not close and shows as missing in the unit report. The whole institution uses the system: academic and administrative staff alike carry out their tasks and upload the evidence.</p>
+    <h3>Committee terms and hierarchy</h3>
+    <p>Committees are managed by term; membership history is kept with dates, so who sat on which committee in which term can be traced back. Unit committees are linked to parent committees (department, faculty, university quality committee); a committee's screen shows its parent and sub-committees.</p>
+    <figure style="margin:26px 0 8px">
+      <img src="/assets/qualityos/komisyon-en.webp" width="1136" height="595" alt="Committee record: tabs for members, calendar, meetings, decisions, actions, evidence, PDCA and reports; quick view and the committee hierarchy with a parent-committee selector." loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-3);background:#fff">
+      <figcaption class="small muted" style="margin-top:10px">Committee record and committee hierarchy. Demo institution data.</figcaption>
+    </figure>
+    <h3>Process management</h3>
+    <p>Processes are defined with owner, inputs and outputs, versioned and drawn on a canvas in the browser. The performance board keeps target attainment, number of observations and data quality in separate columns; processes due for review fall into a queue.</p>
+    <h3>Regulations and standards</h3>
+    <p>Regulatory clauses that bind the institution are recorded as obligations. Before a change is accepted, its effect on obligations, processes and criteria is previewed; the person who accepts it must be different from the person who entered it. Two versions of a standard are compared, clause lineage is traced, and a gap analysis is run between two criteria sets.</p>
+    <h3>In the field and on the phone</h3>
+    <p>In the iOS and Android app, the auditor takes notes in the field, turns a nonconformity into a finding, attaches evidence on the spot and scans documents with the phone camera. Without a connection, records queue on the device, and the app shows sent records separately from queued ones. The app is distributed to the institution's team as part of the deployment. The interface is in Turkish and English.</p>
+  </section>
+  <section aria-labelledby="h-guvenlik" class="read">
+    <div class="section-head"><h2 id="h-guvenlik">Security and data protection</h2></div>
+    <table>
+      <tr><th>Hosting</th><td>Data is hosted in Germany (EU), in Hetzner's Nuremberg data centre. The institution can also have the system installed on its own servers.</td></tr>
+      <tr><th>Separation of institutional data</th><td>Each institution's data is separated at the database level with row-level security (RLS); the separation is enforced in the database, not only in application code.</td></tr>
+      <tr><th>Segregation of duties</th><td>High-risk permissions require approval by two people; for example, the person who enters a regulatory change cannot accept it alone.</td></tr>
+      <tr><th>Audit log</th><td>Every critical operation is written to the audit log: who changed which record when, and who completed which task.</td></tr>
+      <tr><th>External access</th><td>Data room access is time-limited and by one-time code (OTP), with an assessor role and a view-only observer role, and documents carry a watermark.</td></tr>
+      <tr><th>Backups</th><td>Encrypted backups kept off the server.</td></tr>
+    </table>
+    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%20%28number%20of%20units%2C%20reporting%20calendar%2C%20frameworks%20you%20work%20with%29%3A%0A">Bring your IT and legal teams' questions to the demo.</a><!--/email_off--></p>
+  </section>
+  <section aria-labelledby="h-kurulum" class="read">
+    <div class="section-head"><h2 id="h-kurulum">How deployment works</h2></div>
+    <ol>
+      <li><strong>Discovery.</strong> We go through your unit structure, committees, the accreditation frameworks you work with and your reporting calendar, and settle the identity provider and the archive to migrate.</li>
+      <li><strong>Criteria and unit tree.</strong> Criteria sets are defined in the standards library, the unit tree and committee hierarchy are built, and permissions are granted per unit and committee.</li>
+      <li><strong>Archive migration.</strong> The existing evidence archive is uploaded in bulk; which folder goes to which criterion is mapped together.</li>
+      <li><strong>Training.</strong> The quality coordinator's office, unit representatives and committee secretaries are trained by role; everyone else starts from their own task screen.</li>
+    </ol>
+    <p>The system runs in the browser. Permissions are granted per unit and committee: a unit representative sees only their unit's records, the quality coordinator's office sees everything.</p>
+  </section>
+  <section aria-labelledby="h-dongu" class="read">
+    <div class="section-head"><h2 id="h-dongu">Why the reporting period gets squeezed</h2></div>
+    <table class="kiyas">
+      <tr><th>The usual way</th><th>QualityOS</th></tr>
+      <tr><td>Decisions sit in minutes, minutes in different folders</td><td>Decision records linked to criteria, searched in one place</td></tr>
+      <tr><td>Whether an action was done is learned by word of mouth</td><td>Owner, status and delay on record; delays escalate</td></tr>
+      <tr><td>Evidence is gathered in the week before the report</td><td>Evidence is linked to a criterion when it is created</td></tr>
+      <tr><td>The same document is kept separately by several units</td><td>One record linked from several criteria</td></tr>
+      <tr><td>Nobody measures whether an improvement worked</td><td>No action closes without the PDCA check stage</td></tr>
+      <tr><td>The same nonconformity reappears at every audit</td><td>Recurrence analysis shows how many times it has appeared</td></tr>
+      <tr><td>Documents go to assessors as folders or email attachments</td><td>Time-limited data room access, only to opened documents, logged</td></tr>
+    </table>
+  </section>
+  <section aria-labelledby="h-unv" class="read">
+    <div class="section-head"><h2 id="h-unv">With UNVPortal Labs and Exams</h2></div>
+    <p>QualityOS is deployed on its own. If the institution also uses <a href="/en/unvportal/labs/">UNVPortal Labs</a> or <a href="/en/unvportal/exams/">UNVPortal Exams</a>, QualityOS links their instrument usage reports and programme outcome results as evidence by reading them only; it never writes to those systems, and it records the source of every piece of evidence.</p>
+  </section>
+  <section aria-labelledby="h-sss" class="read">
+    <div class="section-head"><h2 id="h-sss">Frequently asked questions</h2></div>
+    <div class="faq">
+      <details>
+        <summary>Are the YÖKAK criteria ready in the system?</summary>
+        <p>Criteria sets are defined during deployment. QualityOS is not tied to a fixed set: the institution defines the current criteria of the YÖKAK Institutional Accreditation Programme, or any other framework it works with, in the standards library, and the report template is built from those headings. When the criteria change, the two versions are compared.</p>
+      </details>
+      <details>
+        <summary>Where is our data kept?</summary>
+        <p>Data is hosted in Germany (EU), in Hetzner's Nuremberg data centre. Each institution's data is separated at the database level with row-level security. The institution can also have the system installed on its own servers.</p>
+      </details>
+      <details>
+        <summary>Does it work with our single sign-on (SSO)?</summary>
+        <p>Yes. SAML 2.0, OIDC, Microsoft Entra ID, Keycloak and LDAP/Active Directory are supported; SCIM provisions and deprovisions accounts automatically. User mapping and role rules are set up during deployment.</p>
+      </details>
+      <details>
+        <summary>How long does deployment take?</summary>
+        <p>It depends on the number of units, the size of the evidence archive to migrate and the identity provider connection. A schedule for your institution is drawn up in the discovery meeting.</p>
+      </details>
+      <details>
+        <summary>Can we migrate our existing evidence archive?</summary>
+        <p>The existing evidence archive is uploaded to QualityOS in bulk. Which folder goes to which criterion is mapped together during deployment.</p>
+      </details>
+      <details>
+        <summary>How many units can be defined?</summary>
+        <p>There is no limit on the unit tree. Faculties, departments, institutes, centres and administrative units sit in the same tree.</p>
+      </details>
+      <details>
+        <summary>Does AI write the report?</summary>
+        <p>The facts in the report do not come from AI. The report is produced deterministically from evidence records, and a claim without evidence is marked unsupported, so the report cannot be approved. AI only turns those findings into sentences as a draft; the origin of the text can be viewed and nothing is published without human approval.</p>
+      </details>
+      <details>
+        <summary>Is there a mobile app?</summary>
+        <p>There is an iOS and Android app, distributed to the institution's team as part of the deployment. Field notes, findings, evidence attachments and document scanning are done from the phone; without a connection, records queue on the device.</p>
+      </details>
+      <details>
+        <summary>Does QualityOS grant accreditation?</summary>
+        <p>No. QualityOS is quality management software; it holds no authority to accredit, audit or certify. The decision is made by YÖKAK or the relevant accreditation or certification body.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>It is licensed per institution; the price is quoted based on user count and scope. For a quote and a live demo, write to <!--email_off-->contact@erimworks.com<!--/email_off-->.</p>
+      </details>
+    </div>
+  </section>
+  <hr class="rule">
+
+  <section class="read" aria-labelledby="h-talep">
+    <h2 id="h-talep" style="margin-top:0">See it with your own institution</h2>
+    <p>In the demo we walk through a full period using your own unit structure, committees and frameworks. In a trial deployment with sample data, your team tries the same flow themselves.</p>
+    <div class="actions">
+      <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%20%28number%20of%20units%2C%20reporting%20calendar%2C%20frameworks%20you%20work%20with%29%3A%0A">Request a demo</a><!--/email_off-->
+      <!--email_off--><a class="btn btn-quiet" href="mailto:contact@erimworks.com?subject=QualityOS%20trial%20deployment%20with%20sample%20data&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AWhat%20you%20want%20to%20see%20in%20the%20trial%20%28e.g.%20committee%20meeting%2C%20evidence%2C%20corrective%20action%2C%20report%29%3A%0A">Ask for a trial with sample data</a><!--/email_off-->
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p style="margin:0">© <span class="yr">2026</span> Erimworks ·
+      <!--email_off--><a href="mailto:contact@erimworks.com">contact@erimworks.com</a><!--/email_off--> ·
+      <a href="/en/">Home</a> ·
+      <a href="/en/qualityos/">QualityOS</a> ·
+      <a href="/en/contact/">Contact</a> ·
+      <a href="/en/about/">About</a> ·
+      <a href="/gizlilik/">Privacy</a> ·
+      <a href="/qualityos/" hreflang="tr" lang="tr">Türkçe</a>
+    </p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.yr').forEach(function(n){n.textContent=new Date().getFullYear();});</script>
+</body>
+</html>
