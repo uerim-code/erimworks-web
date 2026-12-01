@@ -267,8 +267,8 @@
       <li>Dış değerlendirme ekibi belgeleri süreli ve her erişimi kayıtlı bir veri odasından görür.</li>
     </ul>
     <div class="actions">
-      <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Sunum talep edin</a><!--/email_off-->
-      <!--email_off--><a class="btn btn-quiet" href="mailto:contact@erimworks.com?subject=QualityOS%20%C3%B6rnek%20verili%20deneme%20kurulumu&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0ADenemede%20g%C3%B6rmek%20istedi%C4%9Finiz%20ak%C4%B1%C5%9F%20%28%C3%B6r.%20komisyon%20toplant%C4%B1s%C4%B1%2C%20kan%C4%B1t%2C%20D%C3%96F%2C%20rapor%29%3A%0A">Örnek verili deneme kurulumu isteyin</a><!--/email_off-->
+      <a class="btn btn-primary" href="/qualityos/talep/?tur=sunum">Sunum talep edin</a>
+      <a class="btn btn-quiet" href="/qualityos/talep/?tur=deneme">Örnek verili deneme kurulumu isteyin</a>
     </div>
     <p class="small muted" style="margin-top:14px">Kurumunuz QualityOS kullanıyorsa: <a href="https://quality.unvportal.com/login" rel="noopener">kullanıcı girişi</a> (quality.unvportal.com).</p>
     <figure style="margin:26px 0 8px">
@@ -313,7 +313,7 @@
       <img src="/assets/qualityos/toplanti-tr.webp" width="836" height="400" alt="Toplantı kaydında gündem maddeleri, tutanak metni alanı ve &#x27;Gündem kilitli: yalnızca değişiklik önergesiyle değiştirilebilir&#x27; uyarısı." loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-3);background:#fff">
       <figcaption class="small muted" style="margin-top:10px">Toplantı kaydı: kilitli gündem ve sürümlenen tutanak. Demo kurum verisi.</figcaption>
     </figure>
-    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Bu akışı kendi komisyon yapınız ve rapor takviminizle görmek için sunum isteyin.</a><!--/email_off--></p>
+    <p class="small"><a href="/qualityos/talep/?tur=sunum">Bu akışı kendi komisyon yapınız ve rapor takviminizle görmek için sunum isteyin.</a></p>
   </section>
   <section aria-labelledby="h-konular">
     <div class="section-head">
@@ -377,7 +377,7 @@
       <tr><td><a href="/qualityos/iso-21001-iso-9001/">ISO 21001, ISO 9001, EFQM Mükemmellik Modeli</a></td><td>Yönetim sistemi; belgelendirme ya da değerlendirme kuruluşu verir</td><td>İç denetim, YGG, DÖF ve risk aynı kayıtta → denetçiye paket</td></tr>
     </table>
     <p class="small">QualityOS bir kalite yönetimi yazılımıdır. Hiçbir kurum ya da kuruluş adına akreditasyon, denetim veya belgelendirme yetkisi taşımaz ve bu kuruluşlardan herhangi birinin onayını ya da ortaklığını iddia etmez; akreditasyon kararını ilgili kuruluş verir.</p>
-    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Çalıştığınız çerçeveleri yazın, sunumda ölçüt setlerinizin nasıl kurulacağını gösterelim.</a><!--/email_off--></p>
+    <p class="small"><a href="/qualityos/talep/?tur=sunum">Çalıştığınız çerçeveleri yazın, sunumda ölçüt setlerinizin nasıl kurulacağını gösterelim.</a></p>
   </section>
   <section aria-labelledby="h-karar" class="read">
     <div class="section-head"><h2 id="h-karar">Karar vericiler için</h2></div>
@@ -387,7 +387,7 @@
     <p>Belge peşinde koşmak yerine eksik kalanı görürsünüz: hangi birimin hangi ölçütte kanıtsız kaldığı, hangi toplantının yapılmadığı, hangi eylemin geciktiği listelenir. Birim raporları kurum raporunda toplanır; rapor dönemi kanıt toplama haftasına dönüşmez.</p>
     <h3>Bilgi işlem</h3>
     <p>Kimlik kurumun kendi sağlayıcısından gelir (SAML 2.0, OIDC, Microsoft Entra ID, Keycloak, LDAP ve Active Directory); SCIM ile hesaplar otomatik açılır ve kapanır. Kurum verisi veritabanı düzeyinde satır güvenliğiyle ayrılır. Diğer sistemlerden veri SFTP ve salt okunur veritabanı bağlayıcılarıyla, kod yazmadan alınır. Kurum isterse sistemi kendi sunucusuna kurdurabilir.</p>
-    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Ekibinizin rolüne göre bir sunum planlayalım.</a><!--/email_off--></p>
+    <p class="small"><a href="/qualityos/talep/?tur=sunum">Ekibinizin rolüne göre bir sunum planlayalım.</a></p>
   </section>
   <section aria-labelledby="h-neyapar" class="read">
     <div class="section-head"><h2 id="h-neyapar">Ne yapar</h2></div>
@@ -416,7 +416,7 @@
       <tr><th>Dış erişim</th><td>Veri odasında süreli, tek kullanımlık kodla (OTP) erişim; değerlendirici ve yalnız görüntüleyen izleyici rolü; belgelerde filigran.</td></tr>
       <tr><th>Yedekleme</th><td>Şifreli, sunucu dışında tutulan yedekler.</td></tr>
     </table>
-    <p class="small"><!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Bilgi işlem ve hukuk ekibinizin sorularını sunumda yanıtlayalım.</a><!--/email_off--></p>
+    <p class="small"><a href="/qualityos/talep/?tur=sunum">Bilgi işlem ve hukuk ekibinizin sorularını sunumda yanıtlayalım.</a></p>
   </section>
   <section aria-labelledby="h-kurulum" class="read">
     <div class="section-head"><h2 id="h-kurulum">Kurulum nasıl ilerler</h2></div>
@@ -496,8 +496,8 @@
     <h2 id="h-talep" style="margin-top:0">Kendi kurumunuzla görün</h2>
     <p>Sunumda kendi birim yapınız, komisyonlarınız ve çalıştığınız çerçevelerle bir dönemi baştan sona gösteririz. Örnek verili deneme kurulumunda ekibiniz aynı akışı kendisi dener.</p>
     <div class="actions">
-      <!--email_off--><a class="btn btn-primary" href="mailto:contact@erimworks.com?subject=QualityOS%20sunum%20talebi&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0AMesaj%20%28birim%20say%C4%B1s%C4%B1%2C%20rapor%20takvimi%2C%20ilgilendi%C4%9Finiz%20%C3%A7er%C3%A7eveler%29%3A%0A">Sunum talep edin</a><!--/email_off-->
-      <!--email_off--><a class="btn btn-quiet" href="mailto:contact@erimworks.com?subject=QualityOS%20%C3%B6rnek%20verili%20deneme%20kurulumu&amp;body=Ad%20soyad%3A%0AKurum%3A%0ARol%3A%0AE-posta%3A%0ADenemede%20g%C3%B6rmek%20istedi%C4%9Finiz%20ak%C4%B1%C5%9F%20%28%C3%B6r.%20komisyon%20toplant%C4%B1s%C4%B1%2C%20kan%C4%B1t%2C%20D%C3%96F%2C%20rapor%29%3A%0A">Örnek verili deneme kurulumu isteyin</a><!--/email_off-->
+      <a class="btn btn-primary" href="/qualityos/talep/?tur=sunum">Sunum talep edin</a>
+      <a class="btn btn-quiet" href="/qualityos/talep/?tur=deneme">Örnek verili deneme kurulumu isteyin</a>
     </div>
   </section>
 

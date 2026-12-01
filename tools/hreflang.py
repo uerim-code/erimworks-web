@@ -80,7 +80,8 @@ def main() -> int:
                         hatalar.append(f"{u}: FAQPage şeması görünür SSS ile birebir değil")
                 if "/en/" in u and isinstance(n.get("@type"), list) and "SoftwareApplication" in n["@type"] and "/en/" in n.get("@id", ""):
                     hatalar.append(f"{u}: ürün @id'si /en/ altında; TR köküyle aynı olmalı")
-        for href in set(re.findall(r'href="(/en/[^"#]*)"', p["s"])):
+        # Sorgu dizesi dosya yolunun parçası değil (/en/qualityos/request/?tur=sunum).
+        for href in set(re.findall(r'href="(/en/[^"#?]*)', p["s"])):
             if not (KOK / href.lstrip("/") / "index.html").exists():
                 hatalar.append(f"{u}: kırık bağlantı {href}")
 

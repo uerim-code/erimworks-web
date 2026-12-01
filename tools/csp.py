@@ -35,6 +35,10 @@ from sayfalar import KOK, sayfalar
 # Fonts origin'leri politikadan çıkarıldı (render-blocking dış CSS + 3. taraf).
 # testroster/index.html bekleme listesi kaydını buraya POST ediyor.
 TESTROSTER_API = "https://iebavqhqsldsxjmiquhy.supabase.co"
+# qualityos/talep/ ve en/qualityos/request/ formu talebi buraya POST ediyor
+# (VPS: /root/form-servisi, Cloudflare Tunnel üzerinden). Eksikse gönderim
+# SESSİZCE engellenir ve form "iletilemedi" der.
+FORM_API = "https://form.erimworks.com"
 
 # ⚠ CLOUDFLARE WEB ANALYTICS — DEPODA İZİ YOK. Beacon betiğini Cloudflare
 # KENAR SUNUCUDA yanıta enjekte ediyor, yani HTML kaynağını tarayarak
@@ -88,7 +92,7 @@ def politika() -> str:
         "style-src 'self' 'unsafe-inline'",
         "font-src 'self'",
         f"img-src 'self' data: {GTM} {GA_TOPLAMA}",
-        f"connect-src 'self' {TESTROSTER_API} {CF_RUM} {GTM} {GA_TOPLAMA}",
+        f"connect-src 'self' {TESTROSTER_API} {FORM_API} {CF_RUM} {GTM} {GA_TOPLAMA}",
         "upgrade-insecure-requests",
     ])
 

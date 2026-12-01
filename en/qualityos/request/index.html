@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://erimworks.com/en/qualityos/request/">
+<link rel="alternate" hreflang="tr" href="https://erimworks.com/qualityos/talep/">
+<link rel="alternate" hreflang="en" href="https://erimworks.com/en/qualityos/request/">
+<link rel="alternate" hreflang="x-default" href="https://erimworks.com/qualityos/talep/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Request a demo or a trial deployment — QualityOS</title>
+<meta name="description" content="Request a QualityOS demo or a trial deployment with sample data. Fill in the form and we will reply to the email address you give.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/site.css?v=dcda303776">
+<style>
+form.talep { margin: 28px 0 0; display: grid; gap: 18px; }
+form.talep fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 10px; }
+form.talep legend, form.talep label > span { font-size: var(--t-ui); font-weight: 600; color: var(--ink); }
+form.talep legend { margin-bottom: 8px; padding: 0; }
+form.talep label { display: grid; gap: 6px; }
+form.talep .opt { font-weight: 400; color: var(--muted-2); }
+form.talep input[type=text], form.talep input[type=email], form.talep textarea {
+  width: 100%; padding: 12px 14px; border: 1px solid var(--line-2); border-radius: var(--r-2);
+  font-size: var(--t-body); font-family: inherit; background: var(--surface); color: var(--ink);
+  transition: border-color .16s var(--ease), box-shadow .16s var(--ease);
+}
+form.talep textarea { min-height: 8.5em; resize: vertical; line-height: 1.55; }
+form.talep input:focus, form.talep textarea:focus { border-color: var(--ink); box-shadow: var(--sh-1); outline: none; }
+form.talep .secim { display: grid; gap: 10px; }
+@media (min-width: 40rem) { form.talep .secim { grid-template-columns: 1fr 1fr; } form.talep .iki { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } }
+form.talep .iki { display: grid; gap: 18px; }
+form.talep .secim label {
+  display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px; cursor: pointer;
+  border: 1px solid var(--line-2); border-radius: var(--r-2); background: var(--surface);
+  font-size: var(--t-ui); line-height: 1.45;
+}
+form.talep .secim label:has(input:checked) { border-color: var(--ink); box-shadow: var(--sh-1); }
+form.talep .secim input { margin-top: 3px; accent-color: var(--ink); }
+form.talep .secim strong { display: block; }
+form.talep .secim small { color: var(--muted-2); font-size: var(--t-small); }
+form.talep .bal { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+form.talep button[disabled] { opacity: .6; cursor: default; transform: none; }
+.talep-not { font-size: var(--t-small); color: var(--muted-2); margin: 0; }
+.talep-msg { margin: 0; font-size: var(--t-ui); min-height: 1.4em; }
+.talep-msg[data-tone="error"] { color: var(--danger); }
+.talep-ok { border: 1px solid var(--line-2); border-radius: var(--r-3); padding: 20px 24px; margin-top: 28px; background: var(--surface); }
+.talep-ok:focus { outline: none; }
+</style>
+<noscript><style>#talep-form { display: none; }</style></noscript>
+<script src="/assets/cerez.js?v=5e4ee30156" defer></script>
+</head>
+<body>
+<a class="skip" href="#icerik">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="/en/">Erimworks</a>
+    <nav class="site-nav" aria-label="Main menu">
+      <a href="/en/unvportal/">Software</a>
+      <a href="/en/#apps">Apps</a>
+      <a href="/en/contact/">Contact</a>
+    </nav>
+    <nav class="lang" aria-label="Dil / Language">
+      <a href="/qualityos/talep/" hreflang="tr" lang="tr">TR</a>
+      <a href="/en/qualityos/request/" hreflang="en" aria-current="page">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="icerik" class="wrap">
+  <p class="crumbs"><a href="/en/">Erimworks</a><span>/</span><a href="/en/qualityos/">QualityOS</a><span>/</span>Request</p>
+
+  <div class="read">
+    <h1>Ask for a demo or a trial deployment</h1>
+    <p class="lede">Tell us a few lines about your institution and what you want to see. Your request comes straight to us, and we reply from the email address you give.</p>
+
+    <noscript><p class="talep-not" style="font-size:var(--t-ui)">This form needs JavaScript enabled in your browser. You can also send your request by email to the address below.</p></noscript>
+
+    <form id="talep-form" class="talep">
+      <fieldset>
+        <legend>What would you like?</legend>
+        <div class="secim">
+          <label><input type="radio" name="tur" value="sunum" checked><span><strong>Demo</strong><small>An online walkthrough with your own committee structure and reporting calendar.</small></span></label>
+          <label><input type="radio" name="tur" value="deneme"><span><strong>Trial with sample data</strong><small>Try the flows yourself with your team on a deployment filled with sample data.</small></span></label>
+        </div>
+      </fieldset>
+      <div class="iki">
+        <label><span>Full name</span><input type="text" name="ad" required maxlength="100" autocomplete="name"></label>
+        <label><span>Institution</span><input type="text" name="kurum" required maxlength="150" autocomplete="organization"></label>
+      </div>
+      <div class="iki">
+        <label><span>Role <span class="opt">(optional)</span></span><input type="text" name="rol" maxlength="100" autocomplete="organization-title" placeholder="e.g. Quality coordinator"></label>
+        <label><span>Email</span><input type="email" name="eposta" required maxlength="254" autocomplete="email" spellcheck="false"></label>
+      </div>
+      <label><span>Message <span class="opt">(optional)</span></span><textarea name="mesaj" maxlength="3000" rows="5" placeholder="Number of units, reporting calendar, the frameworks you work with (YÖKAK, programme accreditation, ISO 21001…) or the flow you want to see in the trial."></textarea></label>
+      <div class="bal" aria-hidden="true"><label>Leave this field empty<input type="text" name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
+      <p class="talep-not">Your name, institution, role, email and message are used only to reply to this request and reach us as an email. Details: <a href="/gizlilik/#h-en" hreflang="tr">privacy notice</a>.</p>
+      <div class="actions" style="margin-top:0">
+        <button type="submit" class="btn btn-primary">Send the request</button>
+      </div>
+      <p id="talep-msg" class="talep-msg" role="status" aria-live="polite"></p>
+    </form>
+
+    <div id="talep-ok" class="talep-ok" tabindex="-1" hidden>
+      <p style="margin:0 0 6px"><strong>Your request has reached us.</strong></p>
+      <p style="margin:0">We will reply to the email address you gave. If you want to add anything, simply reply to that email.</p>
+      <p style="margin:14px 0 0"><a href="/en/qualityos/">Back to QualityOS</a></p>
+    </div>
+
+    <p class="small muted" style="margin-top:28px">Prefer email? <!--email_off--><a href="mailto:contact@erimworks.com?subject=QualityOS%20demo%20request&amp;body=Name%3A%0AInstitution%3A%0ARole%3A%0AEmail%3A%0AMessage%3A%0A">contact@erimworks.com</a><!--/email_off--></p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p style="margin:0">© <span class="yr">2026</span> Erimworks ·
+      <!--email_off--><a href="mailto:contact@erimworks.com">contact@erimworks.com</a><!--/email_off--> ·
+      <a href="/en/">Home</a> ·
+      <a href="/en/qualityos/">QualityOS</a> ·
+      <a href="/en/contact/">Contact</a> ·
+      <a href="/en/about/">About</a> ·
+      <a href="/gizlilik/" hreflang="tr">Privacy</a> ·
+      <a href="/qualityos/talep/" hreflang="tr" lang="tr">Türkçe</a>
+    </p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.yr').forEach(function(n){n.textContent=new Date().getFullYear();});</script>
+<script>
+(function () {
+  var form = document.getElementById('talep-form');
+  if (!form || !window.fetch) return;
+  var en = document.documentElement.lang === 'en';
+  var T = en ? {
+    busy: 'Sending…',
+    sure: 'That was quick. Please wait a few seconds and send again.',
+    eposta: 'Please check the email address.',
+    alan: 'Please check the highlighted field.',
+    hiz: 'Too many requests from this connection. Please try again in an hour or write to us by email.',
+    fail: 'The request could not be sent. Please write to contact@erimworks.com instead.'
+  } : {
+    busy: 'Gönderiliyor…',
+    sure: 'Çok hızlı oldu. Birkaç saniye bekleyip yeniden gönderin.',
+    eposta: 'E-posta adresini kontrol edin.',
+    alan: 'İşaretli alanı kontrol edin.',
+    hiz: 'Bu bağlantıdan çok fazla talep geldi. Bir saat sonra yeniden deneyin ya da e-posta ile yazın.',
+    fail: 'Talep iletilemedi. Lütfen contact@erimworks.com adresine e-posta ile yazın.'
+  };
+  var acilis = Date.now();
+  var msg = document.getElementById('talep-msg');
+  var btn = form.querySelector('button[type=submit]');
+  var ok = document.getElementById('talep-ok');
+
+  var tur = new URLSearchParams(location.search).get('tur');
+  if (tur === 'sunum' || tur === 'deneme') {
+    var r = form.querySelector('input[name=tur][value=' + tur + ']');
+    if (r) r.checked = true;
+  }
+  var sayfa = '';
+  try {
+    var ref = new URL(document.referrer);
+    if (ref.origin === location.origin) sayfa = ref.pathname;
+  } catch (e) {}
+
+  function hata(metin, alan) {
+    msg.textContent = metin;
+    msg.setAttribute('data-tone', 'error');
+    btn.disabled = false;
+    if (alan) {
+      var el = form.elements[alan];
+      if (el && el.focus) { el.setAttribute('aria-invalid', 'true'); el.focus(); }
+    }
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (btn.disabled) return;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    Array.prototype.forEach.call(form.querySelectorAll('[aria-invalid]'), function (n) { n.removeAttribute('aria-invalid'); });
+    btn.disabled = true;
+    msg.removeAttribute('data-tone');
+    msg.textContent = T.busy;
+    var f = form.elements;
+    var veri = {
+      tur: (form.querySelector('input[name=tur]:checked') || {}).value || 'sunum',
+      ad: f.ad.value, kurum: f.kurum.value, rol: f.rol.value, eposta: f.eposta.value,
+      mesaj: f.mesaj.value, web_sitesi: f.web_sitesi.value,
+      dil: en ? 'en' : 'tr', sayfa: sayfa, t: acilis
+    };
+    fetch('https://form.erimworks.com/talep', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(veri)
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (b) {
+        if (res.ok && b.ok) {
+          form.hidden = true;
+          ok.hidden = false;
+          ok.focus();
+          return;
+        }
+        if (b.hata === 'sure') return hata(T.sure);
+        if (b.hata === 'hiz') return hata(T.hiz);
+        if (b.hata === 'alan') return hata(b.alan === 'eposta' ? T.eposta : T.alan, b.alan);
+        hata(T.fail);
+      });
+    }).catch(function () { hata(T.fail); });
+  });
+})();
+</script>
+</body>
+</html>
