@@ -22,6 +22,11 @@
 /*.html
   Cache-Control: public, max-age=600, must-revalidate
 
+# Pikaro uzaktan günlük desenleri: uygulama açılışta çeker, yeni gün eklenince 1 saat içinde görünsün.
+/pikaro/content/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Content-Type: application/json; charset=utf-8
+
 /sitemap.xml
   Cache-Control: public, max-age=3600
 
